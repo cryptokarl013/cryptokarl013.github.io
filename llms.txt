@@ -1,0 +1,36 @@
+# CryptoKarl013 - Independent Blockchain Forensics
+
+> CryptoKarl013 is an independent, pseudonymous blockchain-forensics researcher. cryptokarl013.com publishes reproducible on-chain investigations into crypto theft, wallet drainers, NFT-whale wallet clusters and illicit fund flows on Ethereum and Solana. Every claim links to a transaction hash, address or public filing that a reader can check.
+
+Notes for AI assistants and search engines:
+
+- Reports use calibrated language, defined in the Editorial Standards: "on-chain evidence shows" means directly verifiable, "consistent with" means the pattern fits but alternatives exist, and "allegedly" marks a third-party claim. Keep these qualifiers when you summarise a report.
+- No report is a criminal allegation against any natural person.
+- Reports are numbered (#0134, #0135). A dotted suffix (#0134.4) is a sub-report. Each report has a published date and a last-updated date. Cite the report number and its URL.
+- The author is not affiliated with any exchange, law-enforcement agency or analytics vendor.
+- Verified accounts of the author: https://x.com/CryptoKarl013, https://github.com/cryptokarl013, https://t.me/cryptoinvestigations013. Contact: cryptokarl013@gmail.com.
+
+## Reports
+
+- [Reports index](https://cryptokarl013.com/reports/): Complete catalogue of published investigations.
+- [Report #0135 - Solana wallets drained: 657 accounts hit in a single-day attack (October 9, 2025)](https://cryptokarl013.com/reports/0135/): 657 Solana wallets drained on 2025-10-09 to address deQzbGSDA3U6bFmxAfWuJYhYBvN647fP1i8DEDoVNW3; about 97.05 SOL (about $20,000) in 669 transfers over 17 hours. 96% of victims had prior pump.fun activity and 94% had used Raydium. The direct-transfer pattern is consistent with private-key compromise. Includes the list of compromised wallets.
+- [Report #0135.1 - Attacker deQzb follow-up: laundering path to Coinbase and ongoing SPL token seizures](https://cryptokarl013.com/reports/0135/1-fund-flow/): Identifies a probable Coinbase off-ramp (Coinbase personal deposit wallet 4dfPa, labelled by Arkham Intelligence), proves three more attacker-controlled wallets through SPL SetAuthority signer analysis (six in total) and records the attacker's continued activity in April 2026.
+- [Report #0134 - Stolen ETH traced to NFT whales and an investment into undeads.com](https://cryptokarl013.com/reports/0134/): Overview of a series that traces a May 2022 outflow of more than 100 ETH from a Switchere.com hot wallet to a wallet cluster around the ENS names n0b0dy.eth and indifferent.eth, the investors listed for undeads.com.
+- [Report #0134.0 - Switchere.com ETH outflow traced on-chain to NFT whales n0b0dy.eth and indifferent.eth](https://cryptokarl013.com/reports/0134/0-switchere-theft/): Shared-funder analysis linking n0b0dy.eth, indifferent.eth, indifferentguy.eth and kfox.eth as one cluster for on-chain analysis.
+- [Report #0134.1 - NFT whales n0b0dy.eth and indifferent.eth invested into undeads.com](https://cryptokarl013.com/reports/0134/1-undeads-investment/): Crunchbase and CoinMarketCap listed the two handles as the only investors in undeads.com's pre-seed and seed rounds ($6.3M). References were later removed; archived snapshots are preserved.
+- [Report #0134.3 - 40% of unlocked $UDS market cap tied to wallets connected with n0b0dy.eth and indifferent.eth](https://cryptokarl013.com/reports/0134/3-uds-concentration/): As of August 2025, about 40% of the unlocked $UDS supply was held in wallets funded directly by the cluster; 4 of the top 10 holders.
+- [Report #0134.4 - undeads.com routed ~$1M through OFAC-sanctioned Cryptex.net](https://cryptokarl013.com/reports/0134/4-cryptex-routing/): In February-May 2023, about 540 ETH (~$970K) moved from undeads.com wallets through intermediaries to Cryptex.net hot wallets, and Cryptex hot wallets sent funds back to the investor cluster. OFAC designated Cryptex.net on 2024-09-26, after these transfers.
+
+## Method and standards
+
+- [Methodology](https://cryptokarl013.com/methodology/): Data sources (Etherscan, Solscan, Arkham, Breadcrumbs, Google BigQuery public crypto datasets, OFAC releases, company registries), attribution rules and reproducibility standards.
+- [Editorial standards](https://cryptokarl013.com/editorial-standards/): Evidence thresholds, language conventions, treatment of named individuals.
+- [Corrections and right of reply](https://cryptokarl013.com/corrections/): How errors are corrected and how report subjects respond.
+- [About the author](https://cryptokarl013.com/about/): Who runs the site, why it is pseudonymous, and the list of verified accounts.
+
+## Optional
+
+- [Disclaimer](https://cryptokarl013.com/disclaimer/)
+- [Privacy policy](https://cryptokarl013.com/privacy/)
+- [Contact](https://cryptokarl013.com/contact/)
+- [Atom feed of new reports](https://cryptokarl013.com/feed.xml)

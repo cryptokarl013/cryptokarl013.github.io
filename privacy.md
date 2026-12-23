@@ -29,7 +29,7 @@ These logs are controlled by GitHub and governed by [GitHub's Privacy Statement]
 
 ## 3. Data collected by analytics (Google Analytics)
 
-The site uses **Google Analytics 4** (measurement ID `G-C90F5LHLFF`) to understand aggregate readership. Google Analytics collects:
+The site uses **Google Analytics 4** (measurement ID `G-0K0DH79DP2`) to understand aggregate readership. Google Analytics collects:
 
 - Pseudonymous identifiers (a client-side cookie or similar token)
 - Pages viewed, session duration, approximate geography (country/region)

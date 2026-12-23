@@ -1,16 +1,52 @@
+# robots.txt - cryptokarl013.com
+#
+# /reports/0134/2-legal-entity/ names natural persons and is kept out of search
+# results by its <meta name="robots" content="noindex, nofollow"> tag. Search
+# engines that honour that tag must be ALLOWED to crawl the page: if robots.txt
+# blocks it, they never see the noindex and can still index the bare URL from
+# links. Images cannot carry a noindex tag, so the images used only on that page
+# are blocked from crawling for every bot.
+
+# Search engines (honour <meta name="robots" content="noindex">).
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Yandex
+User-agent: Applebot
+Allow: /
+Disallow: /assets/reports/0134/image8.png
+Disallow: /assets/reports/0134/image10.png
+Disallow: /assets/reports/0134/image14.png
+Disallow: /assets/reports/0134/image15.png
+Disallow: /assets/reports/0134/image17.png
+Disallow: /assets/reports/0134/image20.png
+Disallow: /assets/reports/0134/image23.png
+Disallow: /assets/reports/0134/image28.png
+Disallow: /assets/reports/0134/report_0134.2_cover.png
+
+# AI assistants, AI search and everyone else: welcome everywhere except the page
+# that names natural persons. Listed by name so the intent is explicit.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
 User-agent: *
 Allow: /
 Disallow: /reports/0134/2-legal-entity/
-
-User-agent: Googlebot
-Allow: /
-Disallow: /reports/0134/2-legal-entity/
-
-User-agent: Googlebot-Image
-Disallow: /reports/0134/2-legal-entity/
-
-User-agent: Bingbot
-Allow: /
-Disallow: /reports/0134/2-legal-entity/
+Disallow: /assets/reports/0134/image8.png
+Disallow: /assets/reports/0134/image10.png
+Disallow: /assets/reports/0134/image14.png
+Disallow: /assets/reports/0134/image15.png
+Disallow: /assets/reports/0134/image17.png
+Disallow: /assets/reports/0134/image20.png
+Disallow: /assets/reports/0134/image23.png
+Disallow: /assets/reports/0134/image28.png
+Disallow: /assets/reports/0134/report_0134.2_cover.png
 
 Sitemap: https://cryptokarl013.com/sitemap.xml

@@ -1,0 +1,6 @@
+# Looked up by jekyll-seo-tag from each page's `author:` value. Gives the JSON-LD
+# author a display name and a URL, and sets twitter:creator.
+cryptokarl013:
+  name: CryptoKarl013
+  url: https://cryptokarl013.com/about/
+  twitter: CryptoKarl013

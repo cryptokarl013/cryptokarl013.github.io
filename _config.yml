@@ -14,11 +14,24 @@ author: cryptokarl013
 logo: https://avatars.githubusercontent.com/u/212721571?s=400&u=15fab0c2b8fe82ab05e1ab1d50b8e927a8143393&v=4
 show_downloads: false
 google_analytics: G-0K0DH79DP2
+
+# jekyll-seo-tag uses social.name as the site/person name in the homepage and
+# /about/ JSON-LD, and social.links as its sameAs list. Keep the name equal to
+# the brand: search engines and AI assistants read it as the site's identity.
 social:
-  name: GitHub
+  name: CryptoKarl013
   links:
-    - https://github.com/cryptokarl013
     - https://x.com/CryptoKarl013
+    - https://github.com/cryptokarl013
+    - https://t.me/cryptoinvestigations013
+    - https://www.facebook.com/profile.php?id=61577352392394
+
+# Search-engine ownership checks as <meta> tags (jekyll-seo-tag). Paste the codes
+# from each console; a meta tag survives rebuilds, unlike a verification file.
+# webmaster_verifications:
+#   google: ""
+#   bing: ""
+#   yandex: ""
 
 twitter:
   username: CryptoKarl013
@@ -35,3 +48,5 @@ defaults:
       path: ""
     values:
       author: cryptokarl013
+      # Social card for pages without their own `image:` (reports set their own).
+      image: /assets/og-default.png

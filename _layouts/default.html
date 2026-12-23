@@ -3,25 +3,48 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% else %}<meta name="robots" content="index, follow">{% endif %}
-    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    {% if page.robots %}<meta name="robots" content="{{ page.robots }}">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endif %}
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="icon" href="/assets/icons/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
     <title>{{ page.title }}</title>
     {% seo title=false %}
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link rel="preload" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap" as="style" type="text/css" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,700&display=swap">
+    <link rel="alternate" type="application/atom+xml" title="{{ site.name }} - new reports" href="{{ '/feed.xml' | absolute_url }}">
+    {%- assign url_parts = page.url | split: '/' -%}
+    {%- assign is_report = false -%}
+    {%- if url_parts[1] == 'reports' and url_parts.size > 2 -%}{%- assign is_report = true -%}{%- endif %}
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[
+      {"@type":"Person","@id":"{{ site.url }}/#author","name":"CryptoKarl013","alternateName":"cryptokarl013","url":"{{ site.url }}/about/","image":{{ site.logo | jsonify }},"description":"Independent, pseudonymous blockchain-forensics researcher publishing reproducible on-chain investigations into crypto theft, NFT-whale activity and illicit fund flows.","knowsAbout":["Blockchain forensics","On-chain analysis","Cryptocurrency theft investigation","Crypto wallet drainers","Ethereum","Solana","Anti-money laundering","OFAC sanctions"],"sameAs":{{ site.social.links | jsonify }}}
+      {%- if page.url == '/about/' -%}
+      ,{"@type":"ProfilePage","@id":"{{ site.url }}/about/#profile","url":"{{ site.url }}/about/","name":{{ page.title | jsonify }},"mainEntity":{"@id":"{{ site.url }}/#author"}}
+      {%- endif -%}
+      {%- if is_report -%}
+      ,{"@type":"BreadcrumbList","itemListElement":[
+        {"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},
+        {"@type":"ListItem","position":2,"name":"Reports","item":"{{ site.url }}/reports/"}
+        {%- if url_parts.size > 3 -%}
+        {%- assign parent_url = '/reports/' | append: url_parts[2] | append: '/' -%}
+        {%- assign parent = site.pages | where: 'url', parent_url | first -%}
+        ,{"@type":"ListItem","position":3,"name":{{ parent.title | split: ' - ' | first | jsonify }},"item":"{{ site.url }}{{ parent_url }}"}
+        ,{"@type":"ListItem","position":4,"name":{{ page.title | split: ' - ' | first | jsonify }},"item":"{{ site.url }}{{ page.url }}"}
+        {%- else -%}
+        ,{"@type":"ListItem","position":3,"name":{{ page.title | split: ' - ' | first | jsonify }},"item":"{{ site.url }}{{ page.url }}"}
+        {%- endif -%}
+      ]}
+      {%- endif %}
+    ]}
+    </script>
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
     <script async src="/assets/js/custom.js"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-M7WJ7B53GT"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-0K0DH79DP2');
-</script>
-    
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', '{{ site.google_analytics }}');
+    </script>
   </head>
   <body>
     <div class="container">
@@ -64,7 +87,8 @@
           <a href="/corrections/">Corrections</a> ·
           <a href="/disclaimer/">Disclaimer</a> ·
           <a href="/privacy/">Privacy</a> ·
-          <a href="/contact/">Contact</a>
+          <a href="/contact/">Contact</a> ·
+          <a href="/feed.xml">Feed</a>
         </p>
       </div>
     </footer>
