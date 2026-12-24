@@ -5,7 +5,7 @@ permalink: /reports/
 canonical_url: https://cryptokarl013.com/reports/
 author: cryptokarl013
 date: 2026-04-24
-last_modified_at: 2026-04-24
+last_modified_at: 2026-12-23
 ---
 
 # Reports
@@ -13,6 +13,14 @@ last_modified_at: 2026-04-24
 The full catalogue of published on-chain investigations. Reports are numbered sequentially; a dotted suffix (e.g. `0134.2`) denotes a sub-report that extends an earlier investigation with new evidence.
 
 Pages that name natural persons as they appear in public corporate filings are kept out of search engine indexes. They remain reachable via direct link from this page.
+
+## Report #0136 - Drift v1 refund-vault exploit (December 2026)
+
+A follow-up to public research on the exploit that drained 540,258.53 USDC from the Drift v1 refund vault on Solana. It links the attacker's funding to the September 2026 Zentra Finance exploit on Citrea, traces the attacker's first gas back to Ethereum through Bridgers, follows 2,342 SOL that left the attacker's NEAR Intents receiver on December 18–22 into USDT on TRON, Ethereum and NEAR, and shows parts of the route were set up on December 9.
+
+| № | Title | Published | Updated |
+|---|---|---|---|
+| [0136](/reports/0136/) | Drift v1 refund-vault exploit: pre-attack funding from Ethereum and where the SOL went, December 18–22, 2026 | 2026-12-24 | 2026-12-24 |
 
 ## Report #0135 - Solana drainer `deQzb` (October 2025)
 

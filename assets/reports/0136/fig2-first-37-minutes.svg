@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 392" width="920" height="392" role="img" aria-labelledby="t d">
+<title id="t">Figure 2. The 37 minutes before the first attacker transaction, December 16, 2026 (UTC)</title>
+<desc id="d">At 23:20:47 0x4eb5 sends 4.1357 ETH to 0x97c9, which deposits it into MetaMask Bridge at 23:21:47. Bridgers pays 101.79 SOL to B6epTq at 23:23:46. A second pair (0.079 ETH) is paid out as 1.93 SOL at 23:28:52. B6epTq sends 100.5 SOL to 5Nd74F at 23:35:02. 5Nd74F sends 25 SOL to 9Zmk at 23:56:34, and 9Zmk signs the first attacker transaction at 23:58:16, 102 seconds later.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect width="920" height="392" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#191919" text-anchor="start">37 minutes from Ethereum gas to the first attacker transaction</text>
+<text x="16.0" y="46.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">December 16, 2026, UTC. Each dot is one on-chain transaction; the time axis is to scale.</text>
+<text x="16.0" y="180.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Ethereum</text>
+<text x="16.0" y="256.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Solana</text>
+<line x1="104.0" y1="176.0" x2="896.0" y2="176.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="104.0" y1="252.0" x2="896.0" y2="252.0" stroke="#e7e7e7" stroke-width="1"/>
+<line x1="112.0" y1="336.0" x2="896.0" y2="336.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="112.0" y1="336.0" x2="112.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="112.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:20</text>
+<line x1="210.0" y1="336.0" x2="210.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="210.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:25</text>
+<line x1="308.0" y1="336.0" x2="308.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="308.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:30</text>
+<line x1="406.0" y1="336.0" x2="406.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="406.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:35</text>
+<line x1="504.0" y1="336.0" x2="504.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="504.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:40</text>
+<line x1="602.0" y1="336.0" x2="602.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="602.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:45</text>
+<line x1="700.0" y1="336.0" x2="700.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="700.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:50</text>
+<line x1="798.0" y1="336.0" x2="798.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="798.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23:55</text>
+<line x1="896.0" y1="336.0" x2="896.0" y2="341.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="896.0" y="355.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">00:00</text>
+<line x1="127.4" y1="76.0" x2="862.0" y2="76.0" stroke="#666666" stroke-width="1"/>
+<line x1="127.4" y1="71.0" x2="127.4" y2="81.0" stroke="#666666" stroke-width="1"/>
+<line x1="862.0" y1="71.0" x2="862.0" y2="81.0" stroke="#666666" stroke-width="1"/>
+<text x="494.7" y="68.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">37 min 29 s</text>
+<line x1="147.0" y1="176.0" x2="185.8" y2="252.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="268.5" y1="176.0" x2="285.8" y2="252.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="172.4" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">119 s</text>
+<text x="283.1" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">53 s</text>
+<line x1="127.4" y1="168.0" x2="127.4" y2="104.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="123.4" y="98.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">23:20:47 and 23:21:47</text>
+<text x="123.4" y="112.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="1" font-weight="400" fill="#666666" text-anchor="start"></text>
+<text x="133.4" y="116.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">4.14 ETH: 0x4eb5 → 0x97c9 → MetaMask Bridge</text>
+<line x1="252.8" y1="168.0" x2="252.8" y2="140.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="258.8" y="136.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">23:27:11 and 23:27:59</text>
+<text x="258.8" y="151.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">0.079 ETH, same route</text>
+<circle cx="127.4" cy="176.0" r="7" fill="#ffffff"/>
+<circle cx="127.4" cy="176.0" r="5" fill="#257de0"/>
+<circle cx="147.0" cy="176.0" r="7" fill="#ffffff"/>
+<circle cx="147.0" cy="176.0" r="5" fill="#257de0"/>
+<circle cx="252.8" cy="176.0" r="7" fill="#ffffff"/>
+<circle cx="252.8" cy="176.0" r="5" fill="#257de0"/>
+<circle cx="268.5" cy="176.0" r="7" fill="#ffffff"/>
+<circle cx="268.5" cy="176.0" r="5" fill="#257de0"/>
+<line x1="185.8" y1="260.0" x2="185.8" y2="276.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="191.8" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">23:23:46</text>
+<text x="191.8" y="299.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">101.79 SOL to B6epTq</text>
+<line x1="285.8" y1="260.0" x2="285.8" y2="306.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="291.8" y="314.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">23:28:52 · 1.93 SOL</text>
+<line x1="406.7" y1="260.0" x2="406.7" y2="276.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="412.7" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">23:35:02</text>
+<text x="412.7" y="299.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">100.5 SOL: B6epTq → 5Nd74F</text>
+<line x1="828.7" y1="260.0" x2="828.7" y2="276.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="832.7" y="284.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="end">23:56:34</text>
+<text x="832.7" y="299.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end">25 SOL: 5Nd74F → 9Zmk</text>
+<line x1="862.0" y1="233.0" x2="862.0" y2="196.0" stroke="#c2c2c2" stroke-width="1"/>
+<path d="M709.0,178.0 L716.0,190.6 L702.0,190.6 Z" fill="#dc3c3d"/>
+<text x="709.0" y="189.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+<text x="721.0" y="190.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">23:58:16 first attacker</text>
+<text x="721.0" y="205.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">transaction, signed by 9Zmk</text>
+<line x1="828.7" y1="237.0" x2="862.0" y2="237.0" stroke="#666666" stroke-width="1"/>
+<line x1="828.7" y1="233.0" x2="828.7" y2="241.0" stroke="#666666" stroke-width="1"/>
+<line x1="862.0" y1="233.0" x2="862.0" y2="241.0" stroke="#666666" stroke-width="1"/>
+<text x="845.4" y="230.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">102 s</text>
+<circle cx="185.8" cy="252.0" r="7" fill="#ffffff"/>
+<circle cx="185.8" cy="252.0" r="5" fill="#f47230"/>
+<circle cx="285.8" cy="252.0" r="7" fill="#ffffff"/>
+<circle cx="285.8" cy="252.0" r="5" fill="#f47230"/>
+<circle cx="406.7" cy="252.0" r="7" fill="#ffffff"/>
+<circle cx="406.7" cy="252.0" r="5" fill="#f47230"/>
+<circle cx="828.7" cy="252.0" r="7" fill="#ffffff"/>
+<circle cx="828.7" cy="252.0" r="5" fill="#f47230"/>
+<circle cx="862.0" cy="252.0" r="8" fill="#ffffff"/>
+<circle cx="862.0" cy="252.0" r="6" fill="#dc3c3d"/>
+<text x="657.7" y="242.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle" font-style="italic">21-minute gap</text>
+<text x="16.0" y="380.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Source: Ethereum and Solana public RPCs; transaction hashes in Part 1 of the report. cryptokarl013.com/reports/0136/</text>
+</svg>

@@ -486,6 +486,45 @@ h2 {
     background-color: white;
 }
 
+/* Report figures */
+.main-content .report-figure {
+    margin: 1.75rem 0 2rem;
+}
+.main-content .report-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #e7e7e7;
+    border-radius: 6px;
+    background: #ffffff;
+}
+.main-content table + p,
+.main-content ul + p,
+.main-content ol + p {
+    margin-top: 1em;
+}
+.main-content .address-table code {
+    word-break: break-all;
+    font-size: 0.78rem;
+}
+.main-content a > code {
+    color: inherit;
+}
+.main-content a:hover > code {
+    text-decoration: underline;
+}
+.main-content .report-figure--screenshot img {
+    max-width: 550px;
+    border: none;
+    background: transparent;
+}
+.main-content .report-figure figcaption {
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.45;
+    color: #606c71;
+}
+
 /* Footer */
 .site-footer {
     position: relative;

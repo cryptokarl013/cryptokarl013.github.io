@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 484" width="920" height="484" role="img" aria-labelledby="t d">
+<title id="t">Figure 3. Where 4CTg&#x27;s SOL went, December 18 to 22, 2026</title>
+<desc id="d">Ranked bars in SOL. Route C to TRON 1,860.96; Route A to Ethereum 213.39; Route B to Ethereum 185.83; Route D to NEAR 46.54; Route B service wallet 35.42. Total 2,342.13 SOL. For context, 4CTg still held 2,836.52 SOL at the time of reading.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect width="920" height="484" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Where 4CTg&#x27;s SOL went: 2,342.13 SOL in nine transfers</text>
+<text x="16.0" y="46.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">December 18–22, 2026. SOL sent by 4CTg, by route; bar colour = chain the funds ended up on.</text>
+<line x1="360.0" y1="92.0" x2="360.0" y2="408.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="360.0" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">0</text>
+<line x1="443.3" y1="92.0" x2="443.3" y2="408.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="443.3" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">500</text>
+<line x1="526.7" y1="92.0" x2="526.7" y2="408.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="526.7" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">1,000</text>
+<line x1="610.0" y1="92.0" x2="610.0" y2="408.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="610.0" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">1,500</text>
+<line x1="693.3" y1="92.0" x2="693.3" y2="408.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="693.3" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">2,000</text>
+<line x1="776.7" y1="92.0" x2="776.7" y2="408.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="776.7" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">2,500</text>
+<line x1="860.0" y1="92.0" x2="860.0" y2="408.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="860.0" y="424.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">3,000</text>
+<text x="860.0" y="440.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end">SOL</text>
+<text x="16.0" y="109.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Route C · to TRON</text>
+<text x="16.0" y="125.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">AYs82k → Bridgers → 105,059.64 USDT</text>
+<path d="M360.0,98.0 H666.2 Q670.2,98.0 670.2,102.0 V114.0 Q670.2,118.0 666.2,118.0 H360.0 Z" fill="#00b894"/>
+<text x="678.2" y="113.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">1,860.96</text>
+<text x="16.0" y="159.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Route A · to Ethereum</text>
+<text x="16.0" y="175.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">BxwXog → Bridgers, Mayan → 0x5D8D → crvUSD</text>
+<path d="M360.0,148.0 H391.6 Q395.6,148.0 395.6,152.0 V164.0 Q395.6,168.0 391.6,168.0 H360.0 Z" fill="#257de0"/>
+<text x="403.6" y="163.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">213.39</text>
+<text x="16.0" y="209.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Route B · to Ethereum</text>
+<text x="16.0" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">B6epTq → Bridgers → 0x97c9 → CryptoPunks</text>
+<path d="M360.0,198.0 H387.0 Q391.0,198.0 391.0,202.0 V214.0 Q391.0,218.0 387.0,218.0 H360.0 Z" fill="#257de0"/>
+<text x="399.0" y="213.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">185.83</text>
+<text x="16.0" y="259.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Route D · to NEAR</text>
+<text x="16.0" y="275.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">9tfHDn → Rango → Omni Bridge</text>
+<path d="M360.0,248.0 H363.9 Q367.8,248.0 367.8,251.9 V264.1 Q367.8,268.0 363.9,268.0 H360.0 Z" fill="#f2a600"/>
+<text x="375.8" y="263.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">46.54</text>
+<text x="16.0" y="309.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Route B · service wallet</text>
+<text x="16.0" y="325.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">B6epTq → 6GGGge → AaZkwh (unidentified)</text>
+<path d="M360.0,298.0 H363.0 Q365.9,298.0 365.9,301.0 V315.0 Q365.9,318.0 363.0,318.0 H360.0 Z" fill="#f47230"/>
+<text x="373.9" y="313.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">35.42</text>
+<line x1="16.0" y1="338.0" x2="860.0" y2="338.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="16.0" y="367.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Still in 4CTg at our read</text>
+<text x="16.0" y="383.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">for comparison; not an outflow</text>
+<path d="M360.0,356.0 H828.8 Q832.8,356.0 832.8,360.0 V372.0 Q832.8,376.0 828.8,376.0 H360.0 Z" fill="#b4b4b4"/>
+<text x="840.8" y="371.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">2,836.52</text>
+<text x="16.0" y="472.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Source: Solana public RPC (every 4CTg outflow of 1 SOL or more since Dec 18); Bridgers and Mayan order records. cryptokarl013.com/reports/0136/</text>
+</svg>

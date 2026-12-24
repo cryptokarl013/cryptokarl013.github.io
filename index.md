@@ -50,6 +50,12 @@ author: cryptokarl013
             </p>
             <ul class="report-list">
                 <li class="report-item">
+                    <a href="/reports/0136/" class="report-link">
+                        Report #0136 - Drift v1 refund-vault exploit: pre-attack funding from Ethereum and where the SOL went (December 2026)
+                    </a>
+                    <span class="report-date">Published: 2026-12-24 · Updated: 2026-12-24</span>
+                </li>
+                <li class="report-item">
                     <a href="/reports/0135/" class="report-link">
                         Report #0135 - Solana wallets drained: 657 accounts hit in a single-day attack (October 9, 2025)
                     </a>

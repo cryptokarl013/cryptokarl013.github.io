@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 676" width="920" height="676" role="img" aria-labelledby="t d">
+<title id="t">Figure 5. Route C: the TRON cash-out on December 21, 2026, and when its wallets were set up</title>
+<desc id="d">4CTg sends 1,860.96 SOL to AYs82k and 7w4uHc. AYs82k splits 1,850.11 SOL into ERsL2a (1,289.88) and Dk9S1U (560.24). Through seven Bridgers orders (one refunded) they receive 73,388.71 USDT at TSYnNK and 31,670.93 USDT at TU8EBi on TRON. TSYnNK pays TSukRN 70,020 and TTXxEk5F 3,250; TU8EBi pays TCEs2t 30,120 and, on December 23, TTXxEk5F 1,090. TSukRN and TCEs2t both pay TKEQ8R. TKEQ8R, TCEs2t and TSukRN were created within 14 minutes on December 20; TSYnNK was created on December 9.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect width="920" height="676" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Route C: 1,850 SOL became 105,060 USDT on TRON in under two hours</text>
+<text x="16.0" y="46.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">December 21, 2026. Seven Bridgers orders from two Solana wallets; the USDT left the first TRON wallets within minutes.</text>
+<rect x="0.0" y="92.0" width="410.0" height="304.0" rx="0" fill="#f47230" fill-opacity="0.07"/>
+<rect x="0.0" y="92.0" width="410.0" height="4.0" rx="0" fill="#f47230"/>
+<rect x="474.0" y="92.0" width="446.0" height="304.0" rx="0" fill="#00b894" fill-opacity="0.07"/>
+<rect x="474.0" y="92.0" width="446.0" height="4.0" rx="0" fill="#00b894"/>
+<text x="12.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="start">Solana</text>
+<text x="908.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#191919" text-anchor="end">TRON</text>
+<rect x="410.0" y="92.0" width="64.0" height="304.0" rx="0" fill="#f2f2f2"/>
+<text x="442.0" y="114.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="middle">Bridgers</text>
+<text x="442.0" y="129.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">via Trust</text>
+<text x="442.0" y="142.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="middle">Wallet</text>
+<rect x="10.0" y="214.0" width="112.0" height="64.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="13.0" y="220.0" width="4.0" height="52.0" rx="2" fill="#f47230"/>
+<text x="24.0" y="233.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">4CTg</text>
+<text x="24.0" y="248.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">1,860.96 SOL</text>
+<text x="24.0" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">15:20–17:42</text>
+<path d="M122.0,246.0 L138.0,246.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="138.0" y="214.0" width="122.0" height="64.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="141.0" y="220.0" width="4.0" height="52.0" rx="2" fill="#f47230"/>
+<text x="152.0" y="233.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">AYs82k</text>
+<text x="152.0" y="248.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">1,850.11 SOL</text>
+<text x="152.0" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">in and out</text>
+<path d="M260.0,234.0 L270.0,234.0 L270.0,172.0 L276.0,172.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M260.0,258.0 L270.0,258.0 L270.0,328.0 L276.0,328.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="276.0" y="136.0" width="126.0" height="72.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="279.0" y="142.0" width="4.0" height="60.0" rx="2" fill="#f47230"/>
+<text x="290.0" y="155.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">ERsL2a</text>
+<text x="290.0" y="170.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">1,289.88 SOL</text>
+<text x="290.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">first funds Dec 9,</text>
+<text x="290.0" y="201.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">from NEAR</text>
+<rect x="276.0" y="292.0" width="126.0" height="72.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="279.0" y="298.0" width="4.0" height="60.0" rx="2" fill="#f47230"/>
+<text x="290.0" y="311.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Dk9S1U</text>
+<text x="290.0" y="326.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">560.24 SOL</text>
+<text x="290.0" y="342.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">1 order refunded</text>
+<text x="290.0" y="357.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">(294.74 SOL)</text>
+<path d="M402.0,172.0 L482.0,172.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="442.0" y="164.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">4 orders</text>
+<path d="M402.0,328.0 L482.0,328.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="442.0" y="320.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#191919" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">2 orders</text>
+<rect x="482.0" y="136.0" width="126.0" height="72.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="485.0" y="142.0" width="4.0" height="60.0" rx="2" fill="#00b894"/>
+<text x="496.0" y="155.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">TSYnNK</text>
+<text x="496.0" y="170.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">73,388.71 USDT</text>
+<text x="496.0" y="186.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">created Dec 9</text>
+<text x="496.0" y="201.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">02:29 UTC</text>
+<rect x="482.0" y="292.0" width="126.0" height="72.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="485.0" y="298.0" width="4.0" height="60.0" rx="2" fill="#00b894"/>
+<text x="496.0" y="311.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">TU8EBi</text>
+<text x="496.0" y="326.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">31,670.93 USDT</text>
+<text x="496.0" y="342.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">active since</text>
+<text x="496.0" y="357.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">Nov 25</text>
+<rect x="652.0" y="112.0" width="128.0" height="72.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="655.0" y="118.0" width="4.0" height="60.0" rx="2" fill="#00b894"/>
+<text x="666.0" y="131.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">TSukRN</text>
+<text x="666.0" y="146.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">70,020 USDT</text>
+<text x="666.0" y="162.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">created Dec 20</text>
+<text x="666.0" y="177.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">08:10 UTC</text>
+<rect x="652.0" y="214.0" width="128.0" height="64.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="655.0" y="220.0" width="4.0" height="52.0" rx="2" fill="#00b894"/>
+<text x="666.0" y="233.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">TTXxEk5F</text>
+<text x="666.0" y="248.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">3,250 + 1,090 USDT</text>
+<text x="666.0" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">recurring payee</text>
+<rect x="652.0" y="316.0" width="128.0" height="72.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="655.0" y="322.0" width="4.0" height="60.0" rx="2" fill="#00b894"/>
+<text x="666.0" y="335.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">TCEs2t</text>
+<text x="666.0" y="350.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">30,120 USDT</text>
+<text x="666.0" y="366.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">created Dec 20</text>
+<text x="666.0" y="381.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">08:03 UTC</text>
+<path d="M608.0,160.0 L652.0,148.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M608.0,188.0 L652.0,236.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M608.0,312.0 L652.0,258.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M608.0,340.0 L652.0,352.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="798.0" y="188.0" width="118.0" height="116.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="801.0" y="194.0" width="4.0" height="104.0" rx="2" fill="#00b894"/>
+<text x="812.0" y="207.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">TKEQ8R</text>
+<text x="812.0" y="222.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">consolidation</text>
+<text x="812.0" y="238.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">created Dec 20</text>
+<text x="812.0" y="253.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">07:56 UTC</text>
+<text x="812.0" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">balance</text>
+<text x="812.0" y="284.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">304,656 USDT</text>
+<path d="M780.0,148.0 L857.0,148.0 L857.0,188.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M780.0,352.0 L857.0,352.0 L857.0,304.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="16.0" y="448.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#191919" text-anchor="start">When the wallets were set up</text>
+<text x="16.0" y="465.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">Days in December 2026 (UTC). The exploit ran from Dec 16 23:58 to Dec 18 13:29.</text>
+<line x1="40.0" y1="608.0" x2="880.0" y2="608.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="40.0" y1="608.0" x2="40.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="40.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">8</text>
+<line x1="92.5" y1="608.0" x2="92.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="92.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">9</text>
+<line x1="145.0" y1="608.0" x2="145.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="145.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">10</text>
+<line x1="197.5" y1="608.0" x2="197.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="197.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">11</text>
+<line x1="250.0" y1="608.0" x2="250.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="250.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">12</text>
+<line x1="302.5" y1="608.0" x2="302.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="302.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">13</text>
+<line x1="355.0" y1="608.0" x2="355.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="355.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">14</text>
+<line x1="407.5" y1="608.0" x2="407.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="407.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">15</text>
+<line x1="460.0" y1="608.0" x2="460.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="460.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">16</text>
+<line x1="512.5" y1="608.0" x2="512.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="512.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">17</text>
+<line x1="565.0" y1="608.0" x2="565.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="565.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">18</text>
+<line x1="617.5" y1="608.0" x2="617.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="617.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">19</text>
+<line x1="670.0" y1="608.0" x2="670.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="670.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">20</text>
+<line x1="722.5" y1="608.0" x2="722.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="722.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">21</text>
+<line x1="775.0" y1="608.0" x2="775.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="775.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">22</text>
+<line x1="827.5" y1="608.0" x2="827.5" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="827.5" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">23</text>
+<line x1="880.0" y1="608.0" x2="880.0" y2="613.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="880.0" y="627.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">24</text>
+<rect x="512.4" y="578.0" width="82.1" height="22.0" rx="3" fill="#dc3c3d" fill-opacity="0.18"/>
+<path d="M523.4,581.0 L530.4,593.6 L516.4,593.6 Z" fill="#dc3c3d"/>
+<text x="523.4" y="592.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+<text x="534.4" y="593.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">exploit</text>
+<line x1="97.9" y1="601.0" x2="97.9" y2="565.0" stroke="#c2c2c2" stroke-width="1"/>
+<circle cx="97.9" cy="608.0" r="7" fill="#ffffff"/>
+<circle cx="97.9" cy="608.0" r="5" fill="#00b894"/>
+<text x="93.9" y="532.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">Dec 9</text>
+<text x="93.9" y="546.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">TSYnNK created 02:29;</text>
+<text x="93.9" y="560.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">ERsL2a funded from NEAR 03:32</text>
+<line x1="687.6" y1="601.0" x2="687.6" y2="565.0" stroke="#c2c2c2" stroke-width="1"/>
+<circle cx="687.6" cy="608.0" r="7" fill="#ffffff"/>
+<circle cx="687.6" cy="608.0" r="5" fill="#00b894"/>
+<text x="691.6" y="532.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="end">Dec 20, 07:56–08:10</text>
+<text x="691.6" y="546.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end">TKEQ8R, TCEs2t, TSukRN</text>
+<text x="691.6" y="560.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end">created within 14 minutes</text>
+<line x1="758.3" y1="601.0" x2="758.3" y2="509.0" stroke="#c2c2c2" stroke-width="1"/>
+<circle cx="758.3" cy="608.0" r="7" fill="#ffffff"/>
+<circle cx="758.3" cy="608.0" r="5" fill="#f47230"/>
+<text x="754.3" y="490.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start">Dec 21, 16:22–17:58</text>
+<text x="754.3" y="504.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">seven Bridgers orders</text>
+<line x1="860.8" y1="601.0" x2="860.8" y2="565.0" stroke="#c2c2c2" stroke-width="1"/>
+<circle cx="860.8" cy="608.0" r="7" fill="#ffffff"/>
+<circle cx="860.8" cy="608.0" r="5" fill="#00b894"/>
+<text x="864.8" y="546.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="end">Dec 23, 15:13</text>
+<text x="864.8" y="560.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="end">1,090 USDT moves</text>
+<text x="16.0" y="664.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Source: Solana public RPC; Bridgers order records; TronGrid account create_time and TRC-20 transfers. cryptokarl013.com/reports/0136/</text>
+</svg>
