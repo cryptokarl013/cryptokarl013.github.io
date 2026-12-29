@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 790" width="920" height="790" role="img" aria-labelledby="t d">
+<title id="t">Figure 2. Report #0135.2: from the emptied and drained wallets to a probable exchange and a GOOGLx holding</title>
+<desc id="d">Left column, December 2024 to October 2025: 75 wallets were emptied one at a time between 2024-12-20 and 2025-09-15, each transfer signed with the wallet&#x27;s own key; 59 of them had used the SolClaim rent-reclaim service, whose fee wallet is 5ZzbJ2. They lost 886.59 SOL (about 160,400 USDT, valued on the day of each transfer), 36,388.80 USDC and 5,955.61 USDT to 71 storage wallets: 57 were cashed out on 2026-03-29 and 14 were swept into HgAV on 2026-08-10. On 2025-10-08 to 10-10, 1,095 wallets were drained by three collector wallets in sequence: E8kq (16 wallets; 33.23 SOL, about 7,410 USDT), deQzb (657 wallets; roughly 97.05 SOL, about 21,600 USDT) and 5znHu999 (440 wallets; 62.66 SOL, about 13,900 USDT). On 2026-08-07 deQzb sent 5 SOL (about 368 USDT) to 5ZzbJ2. Middle column: a pooled wallet, 7uTT8Xi5 (probably an exchange), received the proceeds at two deposit addresses: 4m8Axgjd got 143,138.62 USDC from the 57 storage wallets on 2026-03-29 and 11,250 USDC from HgAV on 2026-09-03; ASRpnBsE got 17,434.10 USDC from the storage wallet 9V9Z1K6p on 2026-08-09. On 2026-08-10 the three collectors were swept into the new wallet HgAV in one block: deQzb 91.94 SOL (about 7,030 USDT), 5znHu999 61.46 SOL (about 4,700 USDT) and E8kq 33.13 SOL (about 2,530 USDT). That day HgAV received 324.94 SOL from 25 wallets (about 24,800 USDT), 30,094.63 USDC and 18.1 million PUMP (about 50,100 USDT). Right column: HgAV&#x27;s later activity, including 169.93 SOL (about 19,800 USDT) sent back through a fresh wallet, 50 SOL (about 5,770 USDT) split into five pieces and 518.17 SOL (about 57,100 USDT) credited from Super Inu sales, ending on 2026-12-11 with 210.89 GOOGLx (about 56,800 USDT at purchase), a token whose issuer can freeze it, and 1.94 SOL (about 110 USDT).</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect width="920" height="790" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#191919" text-anchor="start">From the emptied and drained wallets to a probable exchange and a GOOGLx holding</text>
+<text x="16.0" y="46.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Each box is a wallet or a group of wallets; arrows are fund movements. All times UTC; ~ USDT at that day&#x27;s price.</text>
+<text x="40.0" y="80.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">2024-12 → 2025-10</text>
+<text x="40.0" y="95.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">wallets emptied, then drained</text>
+<text x="350.0" y="80.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">2026-03-29 → 08-10</text>
+<text x="350.0" y="95.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">cash-outs and consolidation</text>
+<text x="620.0" y="80.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">2026-08-10 → 12-11</text>
+<text x="620.0" y="95.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">what HgAV did next</text>
+<line x1="340.0" y1="66.0" x2="340.0" y2="100.0" stroke="#c2c2c2" stroke-width="1"/>
+<line x1="612.0" y1="66.0" x2="612.0" y2="100.0" stroke="#c2c2c2" stroke-width="1"/>
+<rect x="40.0" y="108.0" width="290.0" height="80.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="114.0" width="4.0" height="68.0" rx="2" fill="#f47230"/>
+<text x="54.0" y="127.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">5ZzbJ2 · SolClaim&#x27;s fee wallet</text>
+<text x="54.0" y="142.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">used before the drain by 86% of sampled</text>
+<text x="54.0" y="158.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">drained wallets, by 0 of 100 control traders</text>
+<text x="54.0" y="173.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">5 SOL (~ 368 USDT) from deQzb, 2026-08-07</text>
+<path d="M185.0,188.0 L185.0,214.0" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="185.0" cy="188.0" r="3" fill="#666666"/>
+<circle cx="185.0" cy="214.0" r="3" fill="#666666"/>
+<text x="193.0" y="205.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">59 of these 75 had used it</text>
+<rect x="40.0" y="214.0" width="290.0" height="94.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="220.0" width="4.0" height="82.0" rx="2" fill="#dc3c3d"/>
+<path d="M61.0,221.0 L68.0,233.6 L54.0,233.6 Z" fill="#dc3c3d"/>
+<text x="61.0" y="232.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+<text x="73.0" y="233.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">75 wallets emptied one at a time</text>
+<text x="54.0" y="248.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">2024-12-20 → 2025-09-15</text>
+<text x="54.0" y="264.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">886.59 SOL (~ 160,400 USDT)</text>
+<text x="54.0" y="279.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">36,388.80 USDC, 5,955.61 USDT</text>
+<text x="54.0" y="295.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">each signed with the emptied wallet&#x27;s key</text>
+<path d="M185.0,308.0 L185.0,328.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="40.0" y="328.0" width="290.0" height="46.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="334.0" width="4.0" height="34.0" rx="2" fill="#257de0"/>
+<text x="54.0" y="347.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">57 storage wallets · § 4.2</text>
+<text x="54.0" y="362.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">cashed out on 2026-03-29 via six relays</text>
+<rect x="40.0" y="378.0" width="290.0" height="46.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="384.0" width="4.0" height="34.0" rx="2" fill="#257de0"/>
+<text x="54.0" y="397.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">14 storage wallets · § 4.1</text>
+<text x="54.0" y="412.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">swept into HgAV on 2026-08-10, one cashed out</text>
+<rect x="40.0" y="444.0" width="290.0" height="62.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="450.0" width="4.0" height="50.0" rx="2" fill="#dc3c3d"/>
+<path d="M61.0,451.0 L68.0,463.6 L54.0,463.6 Z" fill="#dc3c3d"/>
+<text x="61.0" y="462.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+<text x="73.0" y="463.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">1,095 wallets drained</text>
+<text x="54.0" y="478.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">2025-10-08 23:31 → 10-10 01:39</text>
+<text x="54.0" y="494.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">657 on the #0135 list, 438 not on it</text>
+<path d="M185.0,506.0 L185.0,524.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="40.0" y="524.0" width="290.0" height="62.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="530.0" width="4.0" height="50.0" rx="2" fill="#257de0"/>
+<text x="54.0" y="543.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#191919" text-anchor="start">E8kq · 16 wallets</text>
+<text x="54.0" y="558.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">33.23 SOL (~ 7,410 USDT)</text>
+<text x="54.0" y="574.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">2025-10-08 23:31 – 23:58</text>
+<rect x="40.0" y="590.0" width="290.0" height="62.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="596.0" width="4.0" height="50.0" rx="2" fill="#257de0"/>
+<text x="54.0" y="609.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#191919" text-anchor="start">deQzb · 657 wallets</text>
+<text x="54.0" y="624.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">≈ 97.05 SOL (~ 21,600 USDT)</text>
+<text x="54.0" y="640.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">2025-10-09 00:00 – 17:40</text>
+<rect x="40.0" y="656.0" width="290.0" height="62.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="43.0" y="662.0" width="4.0" height="50.0" rx="2" fill="#257de0"/>
+<text x="54.0" y="675.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#191919" text-anchor="start">5znHu999 · 440 wallets</text>
+<text x="54.0" y="690.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">62.66 SOL (~ 13,900 USDT)</text>
+<text x="54.0" y="706.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">2025-10-09 17:46 → 10-10 01:39</text>
+<path d="M40.0,621.0 L24.0,621.0 L24.0,160.0 L40.0,160.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="18.0" y="390.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke" transform="rotate(-90 18.0 390.0)">5 SOL (~ 368 USDT) · 2026-08-07</text>
+<rect x="350.0" y="108.0" width="256.0" height="112.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="353.0" y="114.0" width="4.0" height="100.0" rx="2" fill="#00b894"/>
+<text x="364.0" y="127.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">7uTT8Xi5 · probable exchange</text>
+<text x="364.0" y="142.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">4m8Axgjd: 143,138.62 USDC, 2026-03-29</text>
+<text x="364.0" y="158.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">and 11,250 USDC from HgAV, 2026-09-03</text>
+<text x="364.0" y="173.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">ASRpnBsE: 17,434.10 USDC, 2026-08-09</text>
+<text x="364.0" y="189.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">from 9V9Z1K6p, fees funded by 5ZzbJ2</text>
+<text x="364.0" y="204.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">deposits swept in seconds (inferred)</text>
+<path d="M330.0,351.0 L338.0,351.0 L338.0,146.0 L350.0,146.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M330.0,394.0 L344.0,394.0 L344.0,192.0 L350.0,192.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="350.0" y="346.0" width="256.0" height="124.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="353.0" y="352.0" width="4.0" height="112.0" rx="2" fill="#257de0"/>
+<text x="364.0" y="365.0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">HgAV</text>
+<text x="364.0" y="380.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">created 2026-08-10 12:20:52</text>
+<text x="364.0" y="396.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">12:34:08: all three collectors swept</text>
+<text x="364.0" y="411.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">in one block (slot 438,402,385)</text>
+<text x="364.0" y="427.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">that day: 324.94 SOL from 25 wallets</text>
+<text x="364.0" y="442.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">(~ 24,800 USDT), 30,094.63 USDC and</text>
+<text x="364.0" y="458.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">18.1M PUMP (~ 50,100 USDT)</text>
+<path d="M330.0,412.0 L350.0,412.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<line x1="330.0" y1="555.0" x2="346.0" y2="555.0" stroke="#666666" stroke-width="1.5"/>
+<line x1="330.0" y1="621.0" x2="346.0" y2="621.0" stroke="#666666" stroke-width="1.5"/>
+<line x1="330.0" y1="687.0" x2="346.0" y2="687.0" stroke="#666666" stroke-width="1.5"/>
+<line x1="346.0" y1="555.0" x2="346.0" y2="687.0" stroke="#666666" stroke-width="1.5"/>
+<path d="M346.0,621.0 L366.0,621.0 L366.0,470.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="378.0" y="512.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#191919" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">same block, 12:34:08</text>
+<text x="378.0" y="527.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">deQzb 91.94 SOL (~ 7,030 USDT)</text>
+<text x="378.0" y="542.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">5znHu999 61.46 SOL (~ 4,700 USDT)</text>
+<text x="378.0" y="557.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">E8kq 33.13 SOL (~ 2,530 USDT)</text>
+<path d="M606.0,386.0 L628.0,386.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<line x1="636.0" y1="110.0" x2="636.0" y2="540.0" stroke="#c2c2c2" stroke-width="1"/>
+<circle cx="636.0" cy="120.0" r="6" fill="#ffffff"/>
+<circle cx="636.0" cy="120.0" r="4" fill="#257de0"/>
+<text x="650.0" y="124.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">2026-08-20</text>
+<text x="650.0" y="139.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">sold 325 SOL for 28,247.49 USDC and</text>
+<text x="650.0" y="153.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">18.1M PUMP for 66,834.74 USDC</text>
+<circle cx="636.0" cy="178.0" r="6" fill="#ffffff"/>
+<circle cx="636.0" cy="178.0" r="4" fill="#257de0"/>
+<text x="650.0" y="182.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">2026-09-03</text>
+<text x="650.0" y="197.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">11,250 USDC to 4m8Axgjd, the deposit</text>
+<text x="650.0" y="211.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">address used on 2026-03-29</text>
+<circle cx="636.0" cy="236.0" r="6" fill="#ffffff"/>
+<circle cx="636.0" cy="236.0" r="4" fill="#257de0"/>
+<text x="650.0" y="240.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">2026-09-16 → 11-12</text>
+<text x="650.0" y="255.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">19 payments: 1,830 USDC to D5Cv73aj,</text>
+<text x="650.0" y="269.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">then 1,200 USDC to AsLzYGWW</text>
+<circle cx="636.0" cy="294.0" r="6" fill="#ffffff"/>
+<circle cx="636.0" cy="294.0" r="4" fill="#257de0"/>
+<text x="650.0" y="298.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">2026-09-23</text>
+<text x="650.0" y="313.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">169.93 SOL (~ 19,800 USDT) back</text>
+<text x="650.0" y="327.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">through a fresh wallet, 3swvVEV,</text>
+<text x="650.0" y="341.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">paid by GLzxQh6Q and D8Gome12</text>
+<circle cx="636.0" cy="366.0" r="6" fill="#ffffff"/>
+<circle cx="636.0" cy="366.0" r="4" fill="#257de0"/>
+<text x="650.0" y="370.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">2026-09-24</text>
+<text x="650.0" y="385.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">50 SOL (~ 5,770 USDT) to 4MsdSEwW,</text>
+<text x="650.0" y="399.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">which split it into 5 × 9.0004 SOL</text>
+<circle cx="636.0" cy="424.0" r="6" fill="#ffffff"/>
+<circle cx="636.0" cy="424.0" r="4" fill="#257de0"/>
+<text x="650.0" y="428.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">2026-10-07 → 10-12</text>
+<text x="650.0" y="443.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">net 62,881.19 USDC to 6MUTaps; Super</text>
+<text x="650.0" y="457.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">Inu sales credited HgAV 518.17 SOL</text>
+<text x="650.0" y="471.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">(~ 57,100 USDT)</text>
+<circle cx="636.0" cy="496.0" r="6" fill="#ffffff"/>
+<circle cx="636.0" cy="496.0" r="4" fill="#257de0"/>
+<text x="650.0" y="500.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#191919" text-anchor="start">2026-12-05</text>
+<text x="650.0" y="515.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">sold 703.38 SOL for 39,190.32 USDC</text>
+<path d="M628.0,178.0 L606.0,178.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<path d="M636.0,536.0 L636.0,548.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<rect x="622.0" y="548.0" width="282.0" height="109.0" rx="6" fill="#ffffff" stroke="rgba(11,11,11,0.16)" stroke-width="1"/>
+<rect x="625.0" y="554.0" width="4.0" height="97.0" rx="2" fill="#f2a600"/>
+<text x="636.0" y="567.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">2026-12-11: what HgAV holds</text>
+<text x="636.0" y="582.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">210.89 GOOGLx (~ 56,800 USDT)</text>
+<text x="636.0" y="598.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="600" fill="#191919" text-anchor="start">and 1.94 SOL (~ 110 USDT)</text>
+<text x="636.0" y="613.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">GOOGLx valued at purchase. It is a</text>
+<text x="636.0" y="629.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">Token-2022 token whose issuer holds</text>
+<text x="636.0" y="644.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.2" font-weight="400" fill="#666666" text-anchor="start">a freeze authority</text>
+<rect x="16.0" y="731.0" width="4.0" height="14.0" rx="2" fill="#257de0"/>
+<text x="26.0" y="742.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">operator (inferred)</text>
+<rect x="156.1" y="731.0" width="4.0" height="14.0" rx="2" fill="#f47230"/>
+<text x="166.1" y="742.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">SolClaim fee wallet</text>
+<rect x="296.2" y="731.0" width="4.0" height="14.0" rx="2" fill="#00b894"/>
+<text x="306.2" y="742.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">probable exchange</text>
+<rect x="424.5" y="731.0" width="4.0" height="14.0" rx="2" fill="#f2a600"/>
+<text x="434.5" y="742.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">still held</text>
+<path d="M518.5,730.0 L525.5,742.6 L511.5,742.6 Z" fill="#dc3c3d"/>
+<text x="518.5" y="741.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.8" font-weight="700" fill="#ffffff" text-anchor="middle">!</text>
+<text x="531.5" y="742.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">victims&#x27; wallets</text>
+<path d="M643.9,738.0 L669.9,738.0" fill="none" stroke="#666666" stroke-width="1.5" stroke-linejoin="round" marker-end="url(#ah)"/>
+<text x="677.9" y="742.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">funds moved</text>
+<path d="M763.8,738.0 L785.8,738.0" fill="none" stroke="#666666" stroke-width="1" stroke-linejoin="round"/>
+<circle cx="763.8" cy="738.0" r="3" fill="#666666"/>
+<circle cx="785.8" cy="738.0" r="3" fill="#666666"/>
+<text x="794.8" y="742.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">used the service</text>
+<text x="16.0" y="778.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Source: Solana mainnet-beta public RPC, every transaction cited in the report; USDT values: Binance daily prices (§ 1). cryptokarl013.com/reports/0135/2-consolidation/</text>
+</svg>

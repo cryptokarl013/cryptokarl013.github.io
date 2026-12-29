@@ -50,6 +50,12 @@ author: cryptokarl013
             </p>
             <ul class="report-list">
                 <li class="report-item">
+                    <a href="/reports/0135/2-consolidation/" class="report-link">
+                        Report #0135.2 - The 0135 drain revisited: 1,095 Solana wallets, the SolClaim rent-reclaim service, and the August 2026 consolidation
+                    </a>
+                    <span class="report-date">Published: 2026-12-29 · Updated: 2026-12-29</span>
+                </li>
+                <li class="report-item">
                     <a href="/reports/0136/" class="report-link">
                         Report #0136 - Drift v1 refund-vault exploit: pre-attack funding from Ethereum and where the SOL went (December 2026)
                     </a>
@@ -59,13 +65,13 @@ author: cryptokarl013
                     <a href="/reports/0135/" class="report-link">
                         Report #0135 - Solana wallets drained: 657 accounts hit in a single-day attack (October 9, 2025)
                     </a>
-                    <span class="report-date">Published: 2025-10-17 · Updated: 2026-04-15</span>
+                    <span class="report-date">Published: 2025-10-17 · Updated: 2026-12-29</span>
                 </li>
                 <li class="report-item">
                     <a href="/reports/0135/1-fund-flow/" class="report-link">
-                        Report #0135.1 - Attacker <code>deQzb</code> follow-up: identified Coinbase off-ramp and ongoing SPL seizures
+                        Report #0135.1 (retracted) - Attacker <code>deQzb</code> follow-up: both central findings withdrawn
                     </a>
-                    <span class="report-date">Published: 2026-04-15 · Updated: 2026-04-24</span>
+                    <span class="report-date">Published: 2026-04-15 · Retracted: 2026-12-29</span>
                 </li>
                 <li class="report-item">
                     <a href="/reports/0134/" class="report-link">

@@ -6,12 +6,23 @@ canonical_url: https://cryptokarl013.com/reports/0135/
 image: https://cryptokarl013.com/assets/reports/0135/report_0135_cover.png
 author: cryptokarl013
 date: 2025-10-17
-last_modified_at: 2026-04-24
+last_modified_at: 2026-12-29
 redirect_from:
   - /report-0135-657-solana-wallets-drained-by-deQzbGSDA3U6bFmxAfWuJYhYBvN647fP1i8DEDoVNW3-on-09102025/
 ---
 
 # Report #0135 - Solana Wallets Drained: 657 Accounts Hit in a Single-Day Attack (October 9, 2025)
+
+> **Update 2026-12-29:** A re-examination from raw transactions ([Report #0135.2](/reports/0135/2-consolidation/)) changes four points in this report:
+>
+> 1. **The attack was larger.** `deQzb` was the second of three collector wallets used in sequence. `E8kqdbaC…` collected from 2025-10-08 23:31 UTC and `5znHu999…` collected until 2025-10-10 01:39 UTC. Together the three emptied **1,095 distinct wallets** for about **192.9 SOL**. The 438 wallets not listed here are in a [separate list](/assets/reports/0135/compromised_wallets_0135.2_additional.txt).
+> 2. **The thefts began earlier.** From 2024-12-20 to 2025-09-15, 75 more wallets were emptied one at a time, each transfer signed with the wallet's own key, into single-use storage wallets. Report #0135.2 assesses these as earlier thefts by the same party (Inferred). They are in a [2024–2025 list](/assets/reports/0135/compromised_wallets_0135.2_2024_2025.txt).
+> 3. **`5ZzbJ2mnKeaZKSiCaXGEpY1n7ZJvt33pcABbW8EQz6Dg` is not a pump.fun address.** The "pump.fun tag1" label below is wrong. The address is the fee wallet of **SolClaim**, a token-account rent-reclaim service run as a Telegram bot and web app. By its own published statements, the bot required users' private keys and stored them. In random samples, 86% of drained wallets had used that service, against none of 100 ordinary pump.fun traders. The service's own fee-paying wallet was among the wallets drained, and on 2026-08-07 `deQzb` sent `5ZzbJ2` 5 SOL. That service, rather than pump.fun or Raydium themselves, is now the most specific common point among the victims. The Hypothesis in this report is superseded by § 3 of #0135.2.
+> 4. **Where the funds went.** `deQzb` held the proceeds until 2026-08-10, then sent them, together with the other two collectors' proceeds, to `HgAVgxLbJorwkD85be9Twx3Bo4EUtZNtgPjo9PNvoioX`.
+>
+> **If you ever gave a private key to SolClaim** or to any other "claim your SOL" bot, treat that wallet as compromised, even if it has not been drained ([#0135.2 § 3.6](/reports/0135/2-consolidation/#36-if-you-used-this-service)).
+>
+> Follow-up [Report #0135.1](/reports/0135/1-fund-flow/) has been **retracted**.
 
 ## Abstract
 
@@ -24,7 +35,7 @@ On **October 9, 2025**, 657 Solana wallets were drained of their SOL holdings. A
 
 The direct wallet-to-wallet transfers without DeFi interactions are **consistent with** victim-wallet private-key compromise rather than a signature-phishing or approval-drainer attack. The operational recommendation is therefore that owners of affected wallets move remaining assets to fresh wallets before any further activity.
 
-A follow-up investigation is published as [Report #0135.1 - laundering path and ongoing SPL token seizures](/reports/0135/1-fund-flow/).
+A follow-up investigation is published as [Report #0135.1 - laundering path and ongoing SPL token seizures](/reports/0135/1-fund-flow/) (**retracted 2026-12-29**). The re-examination is [Report #0135.2](/reports/0135/2-consolidation/).
 
 ## Material of investigation
 
@@ -115,7 +126,8 @@ If your wallet appears on the [compromised-wallet list](/assets/reports/0135/com
 
 ## Follow-up
 
-- [**Report #0135.1**](/reports/0135/1-fund-flow/) - traces the attacker's laundering path to a Coinbase deposit wallet, documents three additional attacker-controlled wallets identified via SPL `SetAuthority` signer analysis, and catalogues ongoing April-2026 SPL-token seizures.
+- [**Report #0135.2**](/reports/0135/2-consolidation/) - re-examination from raw transactions: three collector wallets and 1,095 drained wallets, the SolClaim rent-reclaim service most victims had used, earlier thefts from 2024-12-20, and the 2026-08-10 consolidation.
+- [**Report #0135.1**](/reports/0135/1-fund-flow/) - **retracted 2026-12-29**: both central findings, a Coinbase off-ramp and three attacker-controlled wallets, were withdrawn.
 
 ## Right of reply
 

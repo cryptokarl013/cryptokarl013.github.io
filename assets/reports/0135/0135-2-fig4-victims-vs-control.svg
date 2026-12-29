@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 352" width="920" height="352" role="img" aria-labelledby="t d">
+<title id="t">Figure 4. Share of drained wallets and of ordinary traders that had used the 5ZzbJ2 service</title>
+<desc id="d">Share of each random sample with at least one 5ZzbJ2 transaction before 2025-10-09. #0135 list: 55 of 60 (92%); full histories 44 of 49. Additional list: 48 of 60 (80%); full histories 43 of 50. Ordinary pump.fun traders: 0 of 100; full histories 0 of 51. For scale, 1 of the 454 control traders (0.2%) is on either drained list.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#666666"/></marker></defs>
+<rect width="920" height="352" fill="#ffffff"/>
+<text x="16.0" y="26.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#191919" text-anchor="start">Drained wallets had used the service; ordinary traders had not</text>
+<text x="16.0" y="46.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Share of each random sample with at least one 5ZzbJ2 transaction before 2025-10-09.</text>
+<line x1="380.0" y1="92.0" x2="380.0" y2="264.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="380.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">0%</text>
+<line x1="495.0" y1="92.0" x2="495.0" y2="264.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="495.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">25%</text>
+<line x1="610.0" y1="92.0" x2="610.0" y2="264.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="610.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">50%</text>
+<line x1="725.0" y1="92.0" x2="725.0" y2="264.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="725.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">75%</text>
+<line x1="840.0" y1="92.0" x2="840.0" y2="264.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="840.0" y="280.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="middle">100%</text>
+<text x="16.0" y="113.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">#0135 list</text>
+<text x="16.0" y="129.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">random sample of 60 · full history read: 44 of 49</text>
+<path d="M380.0,102.0 H797.7 Q801.7,102.0 801.7,106.0 V118.0 Q801.7,122.0 797.7,122.0 H380.0 Z" fill="#f47230"/>
+<text x="809.7" y="117.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">92%</text>
+<text x="16.0" y="169.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Additional list (438 wallets)</text>
+<text x="16.0" y="185.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">random sample of 60 · full history read: 43 of 50</text>
+<path d="M380.0,158.0 H744.0 Q748.0,158.0 748.0,162.0 V174.0 Q748.0,178.0 744.0,178.0 H380.0 Z" fill="#f47230"/>
+<text x="756.0" y="173.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">80%</text>
+<text x="16.0" y="225.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#191919" text-anchor="start">Ordinary pump.fun traders</text>
+<text x="16.0" y="241.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="400" fill="#666666" text-anchor="start">random sample of 100 · full history read: 0 of 51</text>
+<text x="388.0" y="229.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#191919" text-anchor="start">0%</text>
+<text x="16.0" y="310.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#666666" text-anchor="start">For scale: of the 454 control traders, 1 (0.2%) is on either drained list.</text>
+<text x="16.0" y="340.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#666666" text-anchor="start">Source: Solana mainnet-beta public RPC; samples drawn with seed 1352 (scripts 23 and 24). cryptokarl013.com/reports/0135/2-consolidation/</text>
+</svg>

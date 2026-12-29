@@ -1,213 +1,82 @@
 ---
-title: "Report #0135.1 - Attacker deQzb Follow-up: Laundering Path to Coinbase and Ongoing SPL Token Seizures"
-description: "Follow-up to Report #0135. Identifies a probable Coinbase off-ramp via the 4dfPa deposit wallet, catalogues three additional attacker-controlled wallets via SPL SetAuthority signer analysis, and records ongoing April 2026 activity."
+title: "Report #0135.1 (retracted) - Attacker deQzb Follow-up: Laundering Path to Coinbase and Ongoing SPL Token Seizures"
+description: "Retracted 2026-12-29. Both central findings of this follow-up to Report #0135 are withdrawn: the probable Coinbase off-ramp and the three attacker-controlled wallets. The corrected account is Report #0135.2."
 permalink: /reports/0135/1-fund-flow/
 canonical_url: https://cryptokarl013.com/reports/0135/1-fund-flow/
 image: https://cryptokarl013.com/assets/reports/0135/report_0135_cover.png
 author: cryptokarl013
 date: 2026-04-15
-last_modified_at: 2026-04-24
+last_modified_at: 2026-12-29
 redirect_from:
   - /report-0135-657-solana-wallets-drained-by-deQzbGSDA3U6bFmxAfWuJYhYBvN647fP1i8DEDoVNW3-on-09102025/report-0135.1-fund-flow-analysis-deQzb-to-6Mgca-CMKY-4dfPa/
 ---
 
-# Report #0135.1 - Attacker `deQzb` Follow-up: Laundering Path to Coinbase and Ongoing SPL Token Seizures
+# Report #0135.1 (retracted) - Attacker `deQzb` Follow-up: Laundering Path to Coinbase and Ongoing SPL Token Seizures
 
-> This report is a follow-up to [Report #0135](/reports/0135/).
+> **Retraction 2026-12-29:** Both central findings of this report are withdrawn. A re-examination of the transactions it cites, read directly from the Solana ledger rather than from the Arkham Intelligence export the report relied on, shows that neither finding holds. The corrected account is in [Report #0135.2](/reports/0135/2-consolidation/).
 
-## Abstract
+## What this report claimed, and what the transactions show
 
-A follow-up on-chain investigation of the attacker wallet `deQzbGSDA3U6bFmxAfWuJYhYBvN647fP1i8DEDoVNW3` (the drainer from [Report #0135](/reports/0135/)) produces two linked findings:
+### Finding 2 (withdrawn): "`3ScNE`, `HW66x` and `Futbm` are attacker-controlled; `deQzb` seized $8,530 of SPL tokens via `SetAuthority`"
 
-1. **A probable off-ramp into a specific Coinbase account has been identified**, although the October 2025 stolen SOL batch has not yet been observed traversing it on-chain. In March 2026, `deQzb` forwarded funds to two intermediaries - `CMKY` and `6Mgca` (March 20). `6Mgca` independently deposits SOL into `4dfPa`, which **[Arkham Intelligence](https://intel.arkm.com/explorer/address/4dfPaYTyCyuKKqMyp9Riy84oJmbykceUFBAvRn9d9XSr) labels as a Coinbase Personal Deposit Wallet** - an account-specific deposit address belonging to a single Coinbase user. The two observed `6Mgca → 4dfPa` deposits (Mar 9 and Mar 17) **predate** the `deQzb → 6Mgca` transfer (Mar 20), so those specific deposits could not have carried the October 2025 stolen SOL. What the data does establish is that `6Mgca` - a wallet that subsequently received stolen funds from `deQzb` - maintains an active deposit channel into this Coinbase user's account. That makes this the single most plausible off-ramp for the stolen funds, pending observation of a post-March-20 `6Mgca → 4dfPa` transfer.
-2. **The attacker is still active and controls a broader wallet cluster.** In the 6 days to 2026-04-24, `deQzb` executed 5 transactions that seized SPL token balances via the Solana SPL Token program's `SetAuthority` instruction, with a **net retained USD value of +$8,530**. Applying the `SetAuthority` signing rule proves that three additional wallets - `3ScNEE`, `HW66xmb`, and `Futbm` - are under the attacker's control. Combined with the March laundering path, **six attacker-controlled wallets** are now catalogued, plus one identified off-ramp (Coinbase).
+**Verifiable.** In each of the three `SetAuthority` transactions the report cites, `deQzb` did not sign. The only signer and fee payer is the counterparty wallet:
 
-## Material of investigation
-
-- **Google BigQuery public dataset** - `bigquery-public-data.crypto_solana_mainnet_us.Token Transfers` (used for the March 2026 laundering-path analysis).
-- **Arkham Intelligence export** - full transfer history for `deQzb`, 676 transactions from 2025-10-09 to 2026-04-24 (used for the ongoing-activity analysis).
-- **Solscan** - transaction verification.
-- **Arkham Intelligence labels** - quoted verbatim; `4dfPa` identified as a Coinbase Personal Deposit Wallet.
-- **Solana SPL Token program source** - [authority-change instruction semantics](https://github.com/solana-program/token/blob/main/program/src/processor.rs).
-
-## Attacker-controlled wallet cluster
-
-| Short name | Address | Role |
+| Transaction | Sole signer | What the transaction does |
 |---|---|---|
-| **deQzb**  | [`deQzbGSDA3U6bFmxAfWuJYhYBvN647fP1i8DEDoVNW3`](https://intel.arkm.com/explorer/address/deQzbGSDA3U6bFmxAfWuJYhYBvN647fP1i8DEDoVNW3) | Primary drainer (Report #0135) |
-| **CMKY**   | [`CMKY625CeWehSuqxSrZJiNibKP13FLmcovPorqxkdcxj`](https://intel.arkm.com/explorer/address/CMKY625CeWehSuqxSrZJiNibKP13FLmcovPorqxkdcxj) | Intermediary - received from `deQzb` Mar 2026 |
-| **6Mgca**  | [`6MgcaeMYVfecgMe87UqY8PvtyHQ5FhjeC2XpuoPgyvPb`](https://intel.arkm.com/explorer/address/6MgcaeMYVfecgMe87UqY8PvtyHQ5FhjeC2XpuoPgyvPb) | Intermediary - received from `deQzb`; forwards to Coinbase |
-| **3ScNE**  | [`3ScNEE3m4bKy6NLiLDFu5rbHJj5eg4t4yk8tYNQoZ9Ad`](https://intel.arkm.com/explorer/address/3ScNEE3m4bKy6NLiLDFu5rbHJj5eg4t4yk8tYNQoZ9Ad) | Signed `SetAuthority` to `deQzb` (Apr 2026) |
-| **HW66x**  | [`HW66xmbLcqDyREHJDZkzSaygTJjLt6V3TcktipFosrqJ`](https://intel.arkm.com/explorer/address/HW66xmbLcqDyREHJDZkzSaygTJjLt6V3TcktipFosrqJ) | Signed `SetAuthority` to `deQzb` (Apr 2026) |
-| **Futbm**  | [`Futbm4v55YL4AZhm8r11AfySMuUjVujWHRWWYpE63aFu`](https://intel.arkm.com/explorer/address/Futbm4v55YL4AZhm8r11AfySMuUjVujWHRWWYpE63aFu) | Signed `SetAuthority` to `deQzb` (Apr 2026) |
+| [64e1pf9wew2o…](https://solscan.io/tx/64e1pf9wew2ocgL6MSPFvvpMArYaDDBFpkbUHnkrcdoSdeZS2MtdVJH4JSFBB96fckR2LmbP5KAny8dR2wK6V7Kk) (2026-04-19) | `3ScNE` | Creates a new token account, moves 17,094.41 of its own token into it, sets the account owner to `deQzb`, then **freezes** it |
+| [2io9VbDHyty4…](https://solscan.io/tx/2io9VbDHyty4jCs9A6R3WYsYK33zSHJybQSqAjQqZVKKF3A5WUmAHtQRqPNGrCnbYpv2mY1VRtg1AHQXqcHRc2UD) (2026-04-23) | `HW66x` | Same sequence with 29,570 of its own token |
+| [2XSz5Y7uWeEu…](https://solscan.io/tx/2XSz5Y7uWeEurNrMPMYUbAUJWxiLMmrTMakuHM473CVXhrFDJvXWyoxMv6cntqPVRuuzQnD4C2H315JVGmUNLcsc) (2026-04-24) | `Futbm` | Same sequence with 506,617 of its own token |
 
-## Identified off-ramp
+**Verifiable.** The three tokens are Token-2022 mints whose on-chain configuration gives the issuing wallet a *permanent delegate* (the issuer can move tokens out of any holder's account), a *freeze authority*, and a default state of *frozen* for every new account:
 
-| Short name | Address | Role |
+| Token mint | Issuer (permanent delegate and freeze authority) | Name in token metadata |
 |---|---|---|
-| **4dfPa** | [`4dfPaYTyCyuKKqMyp9Riy84oJmbykceUFBAvRn9d9XSr`](https://intel.arkm.com/explorer/address/4dfPaYTyCyuKKqMyp9Riy84oJmbykceUFBAvRn9d9XSr) | Coinbase Personal Deposit Wallet (Arkham label) - probable off-ramp |
+| `3k5z8WWX6TkpgvDwwr2jDEAaMMwxX56Kj2Xs6HFRjafN` | `3ScNE` | "JupVaultꓸio" (JUPV) |
+| `GM9WxQpAi1SwPnc8YGyojZCFHxoCjp4AAzSQEQfQd5DD` | `HW66x` | "JupEarnꓸio" (JUPE) |
+| `3tWGStNsYF2VihjBPBv4BpZufoY7iJKbCejnPUatBY2V` | `Futbm` | "JupEarnꓸio" (JUPE) |
 
----
+The "dot" in each name is the look-alike character U+A4F8, so the names read as web addresses imitating Jupiter (`jupvault[.]io`, `jupearn[.]io`).
 
-## Part 1 - Laundering path: `deQzb → 6Mgca → 4dfPa [Coinbase]`
+**Verifiable.** The report's "outbound TRANSFER" rows ([5uUty1AnuJ7B…](https://solscan.io/tx/5uUty1AnuJ7BWi8VUeVRtE3vs7TWeA49FayftGoLq7UNAzWC9nhxqAFZwkQizSxMAQjPceEZTCDWEUonDqF7A6N6), [vNyhzwSeLb8r…](https://solscan.io/tx/vNyhzwSeLb8rjRPj3VpWYVErZ6omMRbRvmK6Wiw6L7XHm1sNebFMvavMxV4uCkHCYBcYkCmQ4YRNfUH6dzRCHBt)) are the issuer, again the sole signer, thawing and pulling the same amount back out of `deQzb`'s account *and* out of three other wallets that had been sent the identical amount, then closing the accounts.
 
-### Fund-flow timeline
+**Inferred.** This is the on-chain pattern of an airdrop of phishing lures: an issuer sprays frozen, recallable tokens whose names are look-alike URLs into wallets with large balances (`deQzb` then held about 97 SOL), and recalls them later. `deQzb` was a **recipient**, never controlled the tokens, and retained nothing. `3ScNE`, `HW66x` and `Futbm` are not shown to be connected to the operator of `deQzb`; their very high transaction counts (about 141,500, 145,200 and over 60,000 respectively, in days) fit a mass-distribution bot. The report's "+$8,530 net retained" was a valuation of these frozen tokens in the export and does not correspond to any value `deQzb` held.
 
-```
-6Mgca ──→ 4dfPa [Coinbase Personal Deposit Wallet]  (Mar  9, 2026 19:51 UTC)  ← predates the attacker distribution
-6Mgca ──→ 4dfPa [Coinbase Personal Deposit Wallet]  (Mar 17, 2026 20:14 UTC)  ← predates the attacker distribution
-deQzb (attacker) ──→ CMKY                           (Mar 20, 2026 05:39 UTC)
-deQzb (attacker) ──→ 6Mgca                          (Mar 20, 2026 05:50 UTC)
-```
+The report's argument that "only the current authority can sign `SetAuthority`, so the counterparty must be the attacker" was correct about the instruction but misidentified the account: the authority being changed was that of a token account the issuer had just created for itself, not an account belonging to `deQzb`.
 
-> The two `6Mgca → 4dfPa` deposits occur *before* `6Mgca` receives from `deQzb` on March 20. They establish `6Mgca`'s Coinbase deposit channel but cannot themselves carry the October 2025 stolen SOL. A post-March-20 `6Mgca → 4dfPa` transfer - not yet observed in the available data - is required to prove the specific stolen batch reached Coinbase.
+### Finding 1 (withdrawn): "probable off-ramp of the stolen funds into a Coinbase account via `6Mgca → 4dfPa`"
 
-### 1.1 Attacker wallet distributes stolen funds (March 20, 2026)
+**Verifiable.** The 2026-03-20 transfers the report presents as the distribution of stolen funds were **0.10 SOL** to `CMKY` ([4HLVP9P8fsiN…](https://solscan.io/tx/4HLVP9P8fsiNzcHf4kHPEZGsgriKDk9mAnUzdP2ZzfvPjUPNKGYsS5ouA7EoXugLVauzivEFLRSvmo6oRFh9m39P)) and **0.02 SOL** to `6Mgca` ([3rKsPrSisR5f…](https://solscan.io/tx/3rKsPrSisR5fkJzkp1WciZdcTLQprRfoXmQvR19T2Qy8TUQehfXwdfCgcCrEvsZBLVCKQEEpWuV97Frp6rXvAz8u)). `deQzb` still held 96.94 SOL afterwards. It moved none of it until 2026-08-07, when it sent 5 SOL to another wallet, and swept the rest out on 2026-08-10.
 
-The attacker wallet `deQzb` made 2 outgoing transfers on the same day, 11 minutes apart - a coordinated distribution:
+**Verifiable.** `6Mgca` was itself a **drained wallet**. At 2025-10-09 17:50:24 it lost 0.0577 SOL to `5znHu999…`, the collector that took over from `deQzb` that evening ([2DfHhvHVDx…](https://solscan.io/tx/2DfHhvHVDxmqXWGTiz41Bmutc5ugJRRBEfoifznKxHR1TkZYaKZKBBDR6zjH3Hr94nLBpSJ2mr4QrkYkG85bynYB)). It is on the [additional victim list](/assets/reports/0135/compromised_wallets_0135.2_additional.txt) published with Report #0135.2.
 
-| № | Timestamp (UTC) | From | To | Tx signature |
-|---|---|---|---|---|
-| 1 | 2026-03-20 05:39:29 | deQzb | CMKY | [4HLVP9P8fsiN…](https://solscan.io/tx/4HLVP9P8fsiNzcHf4kHPEZGsgriKDk9mAnUzdP2ZzfvPjUPNKGYsS5ouA7EoXugLVauzivEFLRSvmo6oRFh9m39P) |
-| 2 | 2026-03-20 05:50:30 | deQzb | 6Mgca | [3rKsPrSisR5f…](https://solscan.io/tx/3rKsPrSisR5fkJzkp1WciZdcTLQprRfoXmQvR19T2Qy8TUQehfXwdfCgcCrEvsZBLVCKQEEpWuV97Frp6rXvAz8u) |
+**Verifiable.** After the drain, `6Mgca` kept being used as a trading wallet. From 2025-11-13 to 2026-03-17 it signed about 290 transactions of its own, almost all pump.fun and pump.fun AMM trades. It was funded by four wallets (`DPqsobys…` 11.01 SOL, `D89hHJT5…` 4.19, `GJRs4FwH…` 3.96, `H8sMJSCQ…` 3.09). None of the four is on either victim list, and none appears anywhere in the collectors' or the consolidation wallet's transactions. Two of them, `H8sMJSCQ…` and `GJRs4FwH…`, are labelled "Coinbase 1" and "Coinbase 3" in Dune's open-source Spellbook list of exchange wallets (**Attributed**).
 
-```sql
--- BigQuery: outgoing transfers from the attacker wallet
-SELECT source, destination, block_timestamp, tx_signature
-FROM `bigquery-public-data.crypto_solana_mainnet_us.Token Transfers`
-WHERE source = 'deQzbGSDA3U6bFmxAfWuJYhYBvN647fP1i8DEDoVNW3'
-  AND block_timestamp >= TIMESTAMP('2023-01-01')
-ORDER BY block_timestamp ASC;
-```
+**Verifiable.** Each of the two deposits to `4dfPa` came minutes after a profitable sale in `6Mgca`:
 
-### 1.2 `6Mgca` forwards to the Coinbase deposit wallet `4dfPa`
-
-`6Mgca` sent two transfers to `4dfPa` on March 9 and March 17, 2026 - **before** receiving its own transfer from `deQzb` on March 20. The ordering means `6Mgca` was already operating as an intermediary with an established deposit channel, not a freshly spun-up burn wallet.
-
-| № | Timestamp (UTC) | From | To | Tx signature |
-|---|---|---|---|---|
-| 1 | 2026-03-09 19:51:10 | 6Mgca | 4dfPa | [4tAq2uLGqx7R…](https://solscan.io/tx/4tAq2uLGqx7RYzDshoC42tQbRWNJHJ7ETqmdfTrM1r4DYYdBsvxups5Noyo5i84Y8EesF2baQRcxW1KKeuFCBfhU) |
-| 2 | 2026-03-17 20:14:10 | 6Mgca | 4dfPa | [4C3YgKKsq5mj…](https://solscan.io/tx/4C3YgKKsq5mjWbYmNhXwVSp4k991gDcqPJQM8uhBy5PJ2BW2DfRvygh2z6EDM12YG8MYCdK77Sc5gRsSUKfhNDye) |
-
-```sql
--- BigQuery: transfers from 6Mgca to 4dfPa
-SELECT source, destination, block_timestamp, tx_signature
-FROM `bigquery-public-data.crypto_solana_mainnet_us.Token Transfers`
-WHERE source = '6MgcaeMYVfecgMe87UqY8PvtyHQ5FhjeC2XpuoPgyvPb'
-  AND destination = '4dfPaYTyCyuKKqMyp9Riy84oJmbykceUFBAvRn9d9XSr'
-  AND block_timestamp >= TIMESTAMP('2023-01-01')
-ORDER BY block_timestamp ASC;
-```
-
-### 1.3 `4dfPa` is labelled a Coinbase Personal Deposit Wallet
-
-The address [`4dfPaYTyCyuKKqMyp9Riy84oJmbykceUFBAvRn9d9XSr`](https://intel.arkm.com/explorer/address/4dfPaYTyCyuKKqMyp9Riy84oJmbykceUFBAvRn9d9XSr) is labelled by **Arkham Intelligence** as a **Coinbase Personal Deposit Wallet**. Personal deposit wallets on Coinbase are assigned to a single account holder, so the two March 2026 deposits from `6Mgca` were credited to one specific Coinbase user.
-
-#### What is and isn't proven
-
-- The two `6Mgca → 4dfPa` deposits (Mar 9 and Mar 17) predate `deQzb → 6Mgca` (Mar 20) and therefore **cannot have carried** the SOL drained on October 9, 2025.
-- Available data **does show** that `6Mgca` maintains a recurring deposit channel into this one specific Coinbase user's account, and that `6Mgca` subsequently received stolen SOL from the attacker wallet `deQzb` on March 20.
-- A post-March-20 `6Mgca → 4dfPa` transfer - not yet observed in the available data - would be required to close the chain.
-
-Once funds reach a Coinbase Personal Deposit Wallet, on-chain tracing stops being meaningful: any subsequent movements belong to Coinbase's internal consolidation infrastructure. Further identification of the account holder would require legal process to Coinbase.
-
-BigQuery confirms that **no reverse transfers** from `6Mgca`, `CMKY`, or `4dfPa` ever returned to `deQzb` - the observed flow is strictly one-directional.
-
----
-
-## Part 2 - Ongoing SPL token seizures via `SetAuthority` (April 2026)
-
-Unlike the October 2025 attack - which drained only native SOL - the April 2026 activity uses a different on-chain primitive: **`SetAuthority`** to seize the owner authority of SPL token accounts.
-
-### 2.1 Activity in the 6 days to 2026-04-24
-
-| Metric | Value |
+| Sale in `6Mgca` | Deposit to `4dfPa` |
 |---|---|
-| Total transactions | 5 |
-| `SET OWNER AUTHORITY` events (inbound) | 3 |
-| `TRANSFER` events (outbound) | 2 |
-| Total USD inflow value | **$19,389.42** |
-| Total USD outflow value | **$10,859.11** |
-| **Net USD retained** | **+$8,530.31** |
-| Distinct SPL token mints involved | 3 |
-| Distinct counterparty addresses | 3 |
+| +7.93 SOL at 2026-03-09 19:44:49 ([5A3bhWpbk8…](https://solscan.io/tx/5A3bhWpbk8tQEPd5WudycQZAPFNGxtKFSwtqqBBcd3yw7xsE2h6aRw36r5YiiUnA85v1KDxoxKKoSUCUrXnMY7TJ)) | 9.14 SOL at 19:51:10 |
+| +2.14 SOL at 2026-03-17 20:12:20 ([5ngsFf5YtF…](https://solscan.io/tx/5ngsFf5YtF5rrzUP7po4ice7fh9fkRSu1sx3Dnp2ZP8z1ejYnViPKCYM1GYTzsEh91AxFPjzdcd7YNQGcuH6wKho)) | 2.24 SOL at 20:14:10 |
 
-### 2.2 Transaction detail
+`4dfPa` has six transactions in total, all between 2026-03-09 and 2026-03-17, and `6Mgca`'s two are its only deposits. It has had no activity since 2026-03-17 (checked on 2026-12-24), so the post-March-20 deposit the report said would "close the chain" never happened.
 
-| № | Timestamp (UTC) | Action | Flow | Counterparty | Amount | Token mint | USD value | Tx |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-04-19 02:00:23 | SET OWNER AUTHORITY | in  | `3ScNEE3m4bKy…` | 17,094.41 | `3k5z8WWX…afN` | $5,964.46 | [64e1pf9wew2o…](https://solscan.io/tx/64e1pf9wew2ocgL6MSPFvvpMArYaDDBFpkbUHnkrcdoSdeZS2MtdVJH4JSFBB96fckR2LmbP5KAny8dR2wK6V7Kk) |
-| 2 | 2026-04-20 18:33:07 | TRANSFER            | out | `3ScNEE3m4bKy…` | 17,094.41 | `3k5z8WWX…afN` | $5,975.66 | [5uUty1AnuJ7B…](https://solscan.io/tx/5uUty1AnuJ7BWi8VUeVRtE3vs7TWeA49FayftGoLq7UNAzWC9nhxqAFZwkQizSxMAQjPceEZTCDWEUonDqF7A6N6) |
-| 3 | 2026-04-23 12:31:18 | SET OWNER AUTHORITY | in  | `HW66xmbLcqDy…` | 29,570.00 | `GM9WxQp…d5DD` | $4,875.90 | [2io9VbDHyty4…](https://solscan.io/tx/2io9VbDHyty4jCs9A6R3WYsYK33zSHJybQSqAjQqZVKKF3A5WUmAHtQRqPNGrCnbYpv2mY1VRtg1AHQXqcHRc2UD) |
-| 4 | 2026-04-24 00:43:43 | TRANSFER            | out | `HW66xmbLcqDy…` | 29,570.00 | `GM9WxQp…d5DD` | $4,883.45 | [vNyhzwSeLb8r…](https://solscan.io/tx/vNyhzwSeLb8rjRPj3VpWYVErZ6omMRbRvmK6Wiw6L7XHm1sNebFMvavMxV4uCkHCYBcYkCmQ4YRNfUH6dzRCHBt) |
-| 5 | 2026-04-24 08:06:03 | SET OWNER AUTHORITY | in  | `Futbm4v55YL4…` | 506,617.00 | `3tWGSt…BY2V` | $8,549.06 | [2XSz5Y7uWeEu…](https://solscan.io/tx/2XSz5Y7uWeEurNrMPMYUbAUJWxiLMmrTMakuHM473CVXhrFDJvXWyoxMv6cntqPVRuuzQnD4C2H315JVGmUNLcsc) |
+**Verifiable.** Both deposits left `4dfPa` within about two minutes. The 9.14 SOL went to `9obNtb5GyUegcs3a1CbBkLuc5hEWynWfJC6gjz5uWQkE` at 19:53:21 ([ytobskw7KS…](https://solscan.io/tx/ytobskw7KSW7q4a6kqDnmgBXju2HCMPJ24rrnPwPpP36CMRvfh85SpJTpmg4yHPJAZiDCWUt1MTjsU3UFQ9neuV)). The 2.24 SOL went to `DPqsobys…` at 20:15:58 ([4UGFvNghvr…](https://solscan.io/tx/4UGFvNghvrcgBHSNDuyrxu22ErpxPPEWcU96RRPK76mci2CW4uWG8H5UmNPemDeCTF7gP11YuY6AyNfyQ8uqvZio)). That is the same `DPqsobys` that had funded `6Mgca`. An address that is swept within minutes into a wallet that also pays the same user is the pattern of an exchange deposit address.
 
-### 2.3 Observations
+**Verifiable.** What followed `deQzb`'s two small payments:
 
-- **New attack primitive: `SetAuthority`.** The October 2025 attack drained SOL via direct transfers and `closeAccount`. The April 2026 activity uses `SetAuthority` to seize the `AccountOwner` authority of SPL token accounts - a different technique that specifically targets token holdings rather than SOL balances.
-- **Target shift from SOL to SPL tokens (likely memecoins).** Each inbound event brings a different SPL token (`3k5z8WWX…`, `GM9WxQp…`, `3tWGSt…`), all with 6 decimals and small unit prices (~$0.017–$0.35), consistent with Solana memecoins (pump.fun / Raydium-listed). This aligns with Report #0135's finding that 96% of victim wallets had pump.fun activity - the attacker appears to be returning to liquidate token holdings that were left behind in the October 2025 SOL-only sweep.
-- **Repeated authority-take → transfer cycle.** Each `SET OWNER AUTHORITY` inbound is followed ~1.5 days later by an outbound `TRANSFER` of the exact same amount of the same token, back to the same counterparty address. For `3ScNEE` and `HW66xmb` the cycle is complete; for `Futbm` the outbound had not yet occurred at export time.
-- **Ongoing, not dormant.** Six months after being publicly identified as a drainer in Report #0135, `deQzb` continues to receive and move tokens worth thousands of USD per week. No exchange or authority has frozen this wallet.
+- **`CMKY`.** Two seconds after the 0.10 SOL arrived (05:39:29), `CMKY` sent 0.0991 SOL on to `CAsea1JzyonP5J5q7Lve8c3PmaxSsbZDny2Y68ABc76v` in a transaction co-signed by `CAsea1Jz`, which also paid the fee ([USFuQYPXsN…](https://solscan.io/tx/USFuQYPXsNUpYT5QQkPeZx6TYqbA4Gr72AzhEQJ9AkXV9kkyzzZDzr93UZ3u37BUZ5FpphiaTc6HaLDK2JMii4B)). Later that morning, transactions paid by `CAsea1Jz` closed `CMKY`'s empty token accounts, with the rent going to `CAsea1Jz` ([45DzdCirBU…](https://solscan.io/tx/45DzdCirBUv9quYvX5FBJk9rTDiTGagSv4ZGGwhwdraqMHreT8PCqurGqYzcqnhNBHVgWPzNxLM2bfRgMHgaZLko)).
+- **`6Mgca`.** Three minutes after the 0.02 SOL (05:50:30), six transactions paid by `5ZzbJ2mn…` (the fee wallet of the SolClaim rent-reclaim service, [#0135.2 § 3.7](/reports/0135/2-consolidation/#37-the-service-is-solclaim)) closed 28 of `6Mgca`'s token accounts, again with the rent going to `CAsea1Jz` ([5tXcm92cvj…](https://solscan.io/tx/5tXcm92cvjpukbfhdTNXjgA4n4NaSNEmBT2q9mSmFWha8mv9NexRtoYM6SH33v2S1RjurtwF83snXyS6RcNgyZRE)). The collector `5znHu999` sent `CAsea1Jz` 0.1 SOL the next day.
 
-### 2.4 Attribution: `3ScNEE`, `HW66xmb`, `Futbm` are attacker-controlled
+**Inferred.** `CMKY` and `6Mgca` are not intermediaries run by the drain's operator. They are wallets whose **keys the operator held**, used on 2026-03-20 as a pass-through and stripped of their token-account rent. The `6Mgca → 4dfPa` deposits are best explained as `6Mgca`'s owner moving their own trading profits to their own exchange account. The alternative is that the operator traded in a wallet it had already drained for four months, with money from four outside wallets, while the owner still held the key and could have taken the funds at any time. We consider that implausible.
 
-The SPL Token program's `SetAuthority` instruction has a strict authorization rule: **only the current authority of a token account can sign a transaction that changes the authority**. The instruction is defined in the [Solana SPL Token program](https://github.com/solana-program/token/blob/main/program/src/processor.rs) and requires a signed instruction from the existing authority - the new authority does *not* need to sign or approve.
+This report therefore presented what is most probably **a victim's exchange deposit address** as the operator's off-ramp. We regret this. `CMKY`, `6Mgca` and `4dfPa` are removed from the catalogued cluster, and `6Mgca` is listed as a drained wallet.
 
-| Event | Previous authority | New authority | Who had to sign |
-|---|---|---|---|
-| 2026-04-19 | `3ScNEE3m4bKy…` | `deQzb…` | **`3ScNEE3m4bKy…` had to sign** |
-| 2026-04-23 | `HW66xmbLcqDy…` | `deQzb…` | **`HW66xmbLcqDy…` had to sign** |
-| 2026-04-24 | `Futbm4v55YL4…` | `deQzb…` | **`Futbm4v55YL4…` had to sign** |
+## What remains valid
 
-For each of the three transactions to land on-chain, the private key of `3ScNEE`, `HW66xmb`, and `Futbm` respectively had to sign. Therefore one of the following is true for each counterparty:
+The observation that `deQzb` did not move the October 2025 proceeds out of the wallet between 2025-10-09 and 2026-03-20 stands, and in fact extends to 2026-08-07. Where those funds went is documented in [Report #0135.2](/reports/0135/2-consolidation/).
 
-1. **The attacker controls the private key of that address** (directly or via prior key compromise). In either case the address is under attacker control.
-2. **The address's owner voluntarily handed over authority to a publicly-known drainer wallet.** Ruled implausible - `deQzb` has been publicly flagged as a SOL drainer since October 2025 and is searchable on Solscan and Arkham; no rational legitimate counterparty would knowingly transfer token ownership to it.
+## Why this happened
 
-Supporting the attacker-controlled interpretation:
+The report relied on an Arkham Intelligence transfer export, which listed the issuers' authority changes as inbound "SET OWNER AUTHORITY" events with the issuer as counterparty and attached USD values to frozen tokens. The underlying transactions were not opened and read instruction by instruction before publication. The re-examination was done from the raw transactions; its scripts and raw responses can be provided on request via [Contact](/contact/).
 
-- **Pattern repetition.** The identical "authority-take → delayed transfer back" sequence occurred three times in six days with three different counterparties - consistent with a scripted operation by a single actor.
-- **Economic irrationality of the alternative.** If `3ScNEE`, `HW66xmb`, `Futbm` were independent parties, they would be gifting ~$19K of tokens to a known drainer. No inbound payment or service explains this.
-- **Fast automated round-trip.** The ~1.5-day cycle between authority change and outbound transfer fits an automated consolidation-and-liquidate pattern.
-- **No reciprocal flow.** `deQzb` does not compensate these wallets.
-
-**Conclusion:** `3ScNEE3m4bKy6NLiLDFu5rbHJj5eg4t4yk8tYNQoZ9Ad`, `HW66xmbLcqDyREHJDZkzSaygTJjLt6V3TcktipFosrqJ`, and `Futbm4v55YL4AZhm8r11AfySMuUjVujWHRWWYpE63aFu` are, with high confidence, either additional wallets operated by the same attacker or wallets whose private keys the attacker has compromised. Operationally the distinction does not matter - the attacker signs for all of them.
-
-### 2.5 SPL token mints seen in this window
-
-| Token mint | Total flow (USD) |
-|---|---|
-| [`3k5z8WWX6TkpgvDwwr2jDEAaMMwxX56Kj2Xs6HFRjafN`](https://solscan.io/token/3k5z8WWX6TkpgvDwwr2jDEAaMMwxX56Kj2Xs6HFRjafN) | $11,940.12 |
-| [`GM9WxQpAi1SwPnc8YGyojZCFHxoCjp4AAzSQEQfQd5DD`](https://solscan.io/token/GM9WxQpAi1SwPnc8YGyojZCFHxoCjp4AAzSQEQfQd5DD) | $9,759.35 |
-| [`3tWGStNsYF2VihjBPBv4BpZufoY7iJKbCejnPUatBY2V`](https://solscan.io/token/3tWGStNsYF2VihjBPBv4BpZufoY7iJKbCejnPUatBY2V) | $8,549.06 (inbound only so far) |
-
----
-
-## Findings
-
-At the evidence thresholds in [Editorial Standards § 1](/editorial-standards/#1-evidence-threshold):
-
-**Laundering path (Part 1):**
-
-- **Verifiable:** On 2026-03-20, `deQzb` forwarded to `CMKY` and `6Mgca` (11 minutes apart). On 2026-03-09 and 2026-03-17, `6Mgca` forwarded to `4dfPa`.
-- **Attributed:** `4dfPa` is labelled a Coinbase Personal Deposit Wallet by Arkham Intelligence.
-- **Chronology caveat (verifiable):** The `6Mgca → 4dfPa` deposits predate `deQzb → 6Mgca`, so those deposits cannot themselves have carried the October 2025 stolen SOL.
-- **Inferred:** The fact that `6Mgca` was already operating as a Coinbase-deposit wallet *before* receiving from `deQzb` makes it the single most plausible off-ramp for the stolen SOL. Final proof would require observation of a post-March-20 `6Mgca → 4dfPa` transfer.
-
-**Ongoing activity and wallet cluster (Part 2):**
-
-- **Verifiable:** `deQzb` remains active through 2026-04-24. Five transactions in the last 6 days; net retained USD **+$8,530**.
-- **Verifiable:** Three `SET OWNER AUTHORITY` events require that `3ScNEE`, `HW66xmb`, and `Futbm` each signed as the previous authority.
-- **Inferred (high confidence):** The attacker controls all three wallets. The alternative - voluntary authority transfer by independent parties to a publicly known drainer - is economically implausible.
-
-## Combined attacker cluster
-
-Six attacker-controlled wallets are now catalogued: `deQzb`, `CMKY`, `6Mgca`, `3ScNE`, `HW66x`, `Futbm`. One off-ramp is identified: `4dfPa` (Coinbase Personal Deposit Wallet).
-
-*This investigation is ongoing. Further updates will be logged here as additional transactions are observed.*
-
-## Right of reply
-
-If you are a party associated with any wallet in this report and believe a claim is inaccurate, please submit via [Corrections](/corrections/). Any response received will be published at the end of this report.
-
-> This report is based on verifiable public blockchain data. It is not a criminal allegation against any natural person. See the [Disclaimer](/disclaimer/).
+*Original report text withdrawn per [Editorial Standards § 5](/editorial-standards/#5-take-down-and-retraction-policy).*

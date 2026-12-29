@@ -5,7 +5,7 @@ permalink: /reports/
 canonical_url: https://cryptokarl013.com/reports/
 author: cryptokarl013
 date: 2026-04-24
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-29
 ---
 
 # Reports
@@ -24,12 +24,13 @@ A follow-up to public research on the exploit that drained 540,258.53 USDC from 
 
 ## Report #0135 - Solana drainer `deQzb` (October 2025)
 
-A Solana drainer wallet compromised 657 user wallets in a single-day attack on October 9, 2025. The follow-up report traces the laundering path and identifies three additional attacker-controlled wallets plus a Coinbase off-ramp.
+Solana wallets emptied with their owners' own keys. The original report covers 657 wallets drained into `deQzb` on October 9, 2025. Report #0135.2 re-examines the drain from raw transactions: three collector wallets emptied 1,095 wallets, 75 more were emptied one at a time from December 2024, most victims had used the SolClaim rent-reclaim service, and on 2026-08-10 the proceeds were consolidated into one wallet. Report #0135.1 has been retracted.
 
 | № | Title | Published | Updated |
 |---|---|---|---|
-| [0135](/reports/0135/) | Solana Wallets Drained: Over 650 Accounts Hit in a Single-Day Attack (October 9, 2025) | 2025-10-17 | 2026-04-15 |
-| [0135.1](/reports/0135/1-fund-flow/) | Attacker `deQzb` follow-up: laundering into Coinbase and ongoing SPL token seizures | 2026-04-15 | 2026-04-24 |
+| [0135](/reports/0135/) | Solana Wallets Drained: Over 650 Accounts Hit in a Single-Day Attack (October 9, 2025) | 2025-10-17 | 2026-12-29 |
+| [0135.1](/reports/0135/1-fund-flow/) | **Retracted 2026-12-29.** Attacker `deQzb` follow-up: laundering into Coinbase and ongoing SPL token seizures | 2026-04-15 | 2026-12-29 |
+| [0135.2](/reports/0135/2-consolidation/) | The 0135 drain revisited: three collector wallets, 1,095 wallets, a shared rent-reclaim service (SolClaim), and the August 2026 consolidation | 2026-12-29 | 2026-12-29 |
 
 ## Report #0134 - Stolen ETH → NFT whales → undeads.com investment
 
